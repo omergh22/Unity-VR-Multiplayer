@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: b52cd6e662292874c8961e7676c6ea9f
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - targetRT: {fileID: 8400000, guid: 0b0b9dbf97be1f24981573ab5b79a426, type: 2}
+  - rayOrigin: {instanceID: 0}
+  - drawAction: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

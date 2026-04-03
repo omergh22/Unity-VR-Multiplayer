@@ -1,0 +1,75 @@
+# =========================
+# Unity generated folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+# =========================
+# Unity cache / artifacts
+# =========================
+sysinfo.txt
+*.stackdump
+*.log
+
+# =========================
+# IDE / Editor generated
+# =========================
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.csproj.user
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Unity crash & temp files
+# =========================
+crashlytics-build.properties
+*.tmp
+*.bak
+
+# =========================
+# Unity Version Control (Plastic)
+# =========================
+.plastic/
+*.private
+*.private.meta
+*.private.*
+
+# =========================
+# Unity services / local package settings
+# =========================
+ProjectSettings/Packages/
+
+# =========================
+# Unity export packages
+# =========================
+*.unitypackage
+
+# =========================
+# Local / legacy ignore files
+# =========================
+ignore.conf
